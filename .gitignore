@@ -1,0 +1,22 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales y respaldos de editores
+*.tmp
+*.bak
+*.swp
+*~
+
+# Variables de entorno y secretos
+.env
+.env.*
+
+# Copias internas adaptadas por una institución (nunca deben subirse)
+*-interno.md
+*-INTERNO.*
+
+# El PDF de release/ está pensado para subirse como adjunto en GitHub Releases.
+# Si prefieres no guardar binarios en el historial de Git, descomenta la línea siguiente:
+release/*.pdf

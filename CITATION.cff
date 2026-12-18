@@ -1,0 +1,47 @@
+# Este archivo activa el botón "Cite this repository" de GitHub y la integración con Zenodo.
+# Opcional: descomenta la línea orcid y escribe tu ORCID (formato https://orcid.org/0000-0000-0000-0000).
+cff-version: 1.2.0
+message: "Si usas o adaptas este estándar, cítalo con los metadatos de este archivo."
+title: "PIVA-RE 1.0: Protocolo Abierto de Ciberseguridad, Privacidad y Gobernanza de IA para Laboratorios de Robótica Educativa"
+type: software
+authors:
+  - given-names: "Juan Jeremias"
+    family-names: "Moreno Caceres"
+    affiliation: "Ingeniería Electrónica / Maestría en Ciberseguridad"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: "CC-BY-SA-4.0"
+repository-code: "https://github.com/juxxan3/piva-re-standard"
+abstract: >-
+  Estándar abierto y operativo para laboratorios escolares (K-12) de
+  robótica educativa que usan inteligencia y visión artificial. Traduce
+  ISO/IEC 42001, 27701 y 27001, con el apoyo de las guías ISO/IEC 27090,
+  42005, 23894, 24745, 27002 y 27035-1, en controles de privacidad de
+  menores, seguridad de red y de kits, cierre de aula, respuesta a
+  incidentes, evaluación de impacto de IA (AIIA) y KPIs. Agnóstico de
+  hardware.
+keywords:
+  - cybersecurity
+  - ai-governance
+  - privacy
+  - educational-robotics
+  - iso-42001
+  - iso-27701
+  - iso-27001
+  - iso-27090
+  - k12-security
+  - stem-education
+preferred-citation:
+  type: standard
+  title: "PIVA-RE 1.0: Protocolo Abierto de Ciberseguridad, Privacidad y Gobernanza de IA para Laboratorios de Robótica Educativa"
+  authors:
+    - given-names: "Juan Jeremias"
+      family-names: "Moreno Caceres"
+      affiliation: "Ingeniería Electrónica / Maestría en Ciberseguridad"
+  version: "1.0.0"
+  year: 2026
+  month: 12
+  edition: "Edición Abierta"
+  license: "CC-BY-SA-4.0"
+  url: "https://github.com/juxxan3/piva-re-standard"

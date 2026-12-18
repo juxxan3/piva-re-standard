@@ -1,0 +1,6 @@
+id,kpi,metrica,meta_obligatoria,frecuencia_medicion,responsable_medicion,fuente_evidencia,clausula,q1_resultado,q1_cumple,q2_resultado,q2_cumple,q3_resultado,q3_cumple,q4_resultado,q4_cumple,acciones_correctivas,observaciones
+KPI-01,Cobertura de consentimiento,% de estudiantes menores con autorización parental verificada previa al módulo de IA,100 %,Por cohorte,Instructor de laboratorio,Registro de consentimientos,4.1.4,,,,,,,,,,
+KPI-02,Cumplimiento de sanitización,"% de sesiones con cierre de cámara, bitácora de estación y borrado de caché y proyectos verificado",100 %,Diaria / semanal,Instructor de laboratorio,Checklists de cierre de aula y bitácora de sanitización,4.4,,,,,,,,,,
+KPI-03,Uso de prácticas no biométricas,% de ejercicios de visión artificial ejecutados con objetos físicos o datasets sintéticos,≥ 90 %,Por módulo,Instructor de laboratorio,Guiones de práctica y checklists de cierre,4.3.1,,,,,,,,,,
+KPI-04,Incidentes de fuga de datos de menores,Número de exposiciones no autorizadas de imágenes o PII,0,Continua,[RESPONSABLE-PRIVACIDAD],Bitácora de incidentes,6,,,,,,,,,,
+KPI-05,Actualización de ficha AIIA y controles,"Revisión formal frente a cambios de versión del entorno de programación, de proveedores o de normas ISO/IEC",1 revisión por semestre,Semestral,[RESPONSABLE-PRIVACIDAD],Fichas AIIA y su registro de revisiones,4.1.3,,,,,,,,,,
