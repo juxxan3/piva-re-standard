@@ -1,47 +1,63 @@
-# Cómo contribuir a PIVA-RE
+# Contributing to PIVA-RE
 
-Gracias por ayudar a mejorar este estándar. PIVA-RE es útil solo si funciona en aulas reales, así que las contribuciones de docentes, responsables de TI, especialistas en privacidad y estudiantes de ciberseguridad son bienvenidas.
+🌐 English | [Español](#contribuir-en-español)
 
-## Antes de escribir: regla de cero datos personales
+Thank you for helping improve this standard. PIVA-RE is only useful if it works in real classrooms, so contributions from teachers, IT staff, privacy specialists and cybersecurity students are welcome.
 
-> **No publiques datos personales de menores ni configuraciones internas de tu institución** en *issues*, *pull requests*, discusiones ni archivos adjuntos.
+## Before you write: zero personal data rule
 
-Esto incluye, sin excepción:
+> **Do not publish personal data of minors or internal configurations of your institution** in issues, pull requests, discussions or attachments.
 
-- nombres, fotos, voces, capturas de pantalla o archivos de proyecto de estudiantes;
-- nombres reales de colegios, del personal o de familias;
-- nombres de redes Wi-Fi o VLAN, direcciones IP, segmentos de red, dominios internos, cuentas de estación o contraseñas;
-- bitácoras reales de aula o de incidentes.
+This includes, without exception:
 
-Usa siempre los marcadores del estándar (`[INSTITUCIÓN]`, `[RED-LAB-AISLADA]`, `[SUBRED-AULA]`, `[CUENTA-ESTACION-AULA]`, `[RESPONSABLE-PRIVACIDAD]`, `[DIRECCIÓN-ACADÉMICA]`, `[DOMINIO-INSTITUCIONAL]`). Si una contribución contiene datos reales, se cerrará y se pedirá su eliminación.
+- names, photos, voices, screenshots or project files of students;
+- real names of schools, staff or families;
+- Wi-Fi or VLAN names, IP addresses, network ranges, internal domains, station accounts or passwords;
+- real classroom or incident logs.
 
-Para reportar una debilidad en un control, no abras un *issue* público: sigue la [política de seguridad](SECURITY.md).
+Always use the standard's placeholders (`[INSTITUTION]`, `[ISOLATED-LAB-NETWORK]`, `[CLASSROOM-SUBNET]`, `[CLASSROOM-STATION-ACCOUNT]`, `[PRIVACY-LEAD]`, `[ACADEMIC-LEADERSHIP]`, `[INSTITUTIONAL-DOMAIN]`, or their Spanish equivalents). A contribution containing real data will be closed and its removal requested.
 
-## Qué tipo de contribuciones aceptamos
+To report a weakness in a control, do not open a public issue: follow the [security policy](SECURITY.md).
 
-| Tipo | Qué incluir |
+## What we accept
+
+| Type | What to include |
 |---|---|
-| **Mejoras técnicas** | El control o la cláusula afectada (por ejemplo, 4.2.4), el problema, la propuesta y la norma o fuente que la respalda. |
-| **Adaptaciones por país o legislación** | Un anexo nuevo que relacione los requisitos de PIVA-RE con la ley de protección de datos o de menores aplicable, citando la norma legal oficial y su fecha. No modifica el texto base. |
-| **Traducciones** | Una carpeta por idioma (por ejemplo, `docs/en/`) que mantenga la numeración de cláusulas. El texto en español es la versión de referencia. |
-| **Casos de estudio** | Experiencias de adopción totalmente anonimizadas: tipo de institución, nivel educativo, kits usados, qué funcionó y qué no. |
-| **Plataformas de referencia** | Nuevas filas para el Anexo A, con enlace a la documentación oficial del fabricante. |
+| **Technical improvements** | The affected control or clause (for example, 4.2.4), the problem, the proposal and the standard or source that supports it. |
+| **Country or legal adaptations** | A new annex mapping PIVA-RE requirements to the applicable data protection or child protection law, citing the official legal text and its date. It does not change the base text. Annex D (U.S.) is the model. |
+| **Translations** | One folder per language (for example, `docs/fr/`) that keeps the clause numbering. |
+| **Case studies** | Fully anonymized adoption experiences: type of institution, grade level, kits used, what worked and what did not. |
+| **Reference platforms** | New rows for Annex A, with a link to the manufacturer's official documentation. |
 
-## Proceso
+## Process
 
-1. Abre un *issue* que describa la propuesta antes de trabajar en cambios grandes.
-2. Haz un *fork*, crea una rama descriptiva (por ejemplo, `mejora/4.2.4-ble`) y envía un *pull request*.
-3. Si cambias un requisito, actualiza a la vez `docs/00-protocolo-completo.md` y la vista temática que lo contiene, para que el texto sea idéntico en ambos.
-4. Añade una entrada en la sección `[Sin publicar]` de [`CHANGELOG.md`](CHANGELOG.md).
-5. Verifica que los enlaces relativos funcionan y que no hay datos personales.
+1. Open an issue describing the proposal before working on large changes.
+2. Fork the repository, create a descriptive branch (for example, `improve/4.2.4-ble`) and open a pull request.
+3. If you change a requirement, update **both language editions** in the same pull request: the full protocol (`docs/en/00-full-protocol.md` and `docs/es/00-protocolo-completo.md`) and the thematic view that contains it, so the text matches everywhere. If you can only write one language, say so and a maintainer will help with the other.
+4. Add an entry under `[Unreleased]` in [`CHANGELOG.md`](CHANGELOG.md).
+5. Check that relative links work and that there is no personal data.
 
-## Estilo
+## Style
 
-- Español neutro técnico, en UTF-8.
-- Usa DEBE, DEBERÍA y PUEDE con el significado definido en el prefacio del protocolo.
-- Cita las normas con su número y año exactos (por ejemplo, ISO/IEC 27002:2022, control 8.22) y no copies texto de normas ISO/IEC: resume con tus palabras.
-- Mantén el marco agnóstico de hardware: describe la función (cámara, enlace inalámbrico, archivo de proyecto) y usa los productos solo como ejemplos.
+- Technical English (U.S.) or neutral technical Spanish, in UTF-8.
+- Use MUST, SHOULD and MAY (DEBE, DEBERÍA and PUEDE) as defined in the protocol's preface.
+- Cite standards with their exact number and year (for example, ISO/IEC 27002:2022, control 8.22) and do not copy text from ISO/IEC standards: summarize in your own words.
+- Keep the framework hardware-agnostic: describe the function (camera, wireless link, project file) and use products only as examples.
+- Both editions are equivalent; if they diverge, the Spanish text prevails.
 
-## Licencia de las contribuciones
+## License of contributions
 
-Al enviar una contribución aceptas que se publique bajo la licencia del proyecto, [CC BY-SA 4.0](LICENSE).
+By submitting a contribution you agree that it is published under the project's license, [CC BY-SA 4.0](LICENSE).
+
+---
+
+## Contribuir en español
+
+Gracias por ayudar a mejorar este estándar. Las reglas son las mismas que arriba; este es el resumen:
+
+- **Regla de cero datos personales:** no publiques datos personales de menores ni configuraciones internas de tu institución (nombres, fotos, voces, archivos de proyecto, nombres reales de colegios, redes Wi-Fi o VLAN, direcciones IP, dominios internos, cuentas o contraseñas, bitácoras reales) en *issues*, *pull requests*, discusiones ni adjuntos. Usa siempre los marcadores del estándar (`[INSTITUCIÓN]`, `[RED-LAB-AISLADA]`, `[SUBRED-AULA]`, `[CUENTA-ESTACION-AULA]`, `[RESPONSABLE-PRIVACIDAD]`, `[DIRECCIÓN-ACADÉMICA]`, `[DOMINIO-INSTITUCIONAL]`).
+- **Debilidades en un control:** no abras un *issue* público; sigue la [política de seguridad](SECURITY.md#política-de-seguridad-en-español).
+- **Qué aceptamos:** mejoras técnicas, adaptaciones por país o legislación (con el Anexo D como modelo), traducciones, casos de estudio anonimizados y nuevas plataformas de referencia para el Anexo A.
+- **Proceso:** abre un *issue* antes de cambios grandes, trabaja en una rama propia y, si cambias un requisito, actualiza **las dos ediciones** (inglés y español) en el mismo *pull request*. Si solo puedes escribir en un idioma, indícalo y te ayudamos con el otro. Añade una entrada en `[Unreleased]` del [CHANGELOG](CHANGELOG.md).
+- **Estilo:** usa DEBE, DEBERÍA y PUEDE según el prefacio, cita las normas con número y año exactos y no copies texto de normas ISO/IEC. Ambas ediciones son equivalentes; si difieren, prevalece el texto en español.
+- **Licencia:** al contribuir aceptas publicar tu aporte bajo [CC BY-SA 4.0](LICENSE).

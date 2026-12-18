@@ -1,0 +1,6 @@
+id,kpi,metric,mandatory_target,measurement_frequency,measurement_owner,evidence_source,clause,q1_result,q1_met,q2_result,q2_met,q3_result,q3_met,q4_result,q4_met,corrective_actions,notes
+KPI-01,Consent coverage,% of minor students with verified parental authorization before the AI module,100%,Per cohort,Lab instructor,Consent register,4.1.4,,,,,,,,,,
+KPI-02,Sanitization compliance,"% of sessions with verified camera closure, station log and deletion of cache and projects",100%,Daily / weekly,Lab instructor,Classroom Teardown checklists and sanitization log,4.4,,,,,,,,,,
+KPI-03,Use of non-biometric activities,% of computer vision exercises carried out with physical objects or synthetic datasets,>= 90%,Per module,Lab instructor,Activity scripts and Teardown checklists,4.3.1,,,,,,,,,,
+KPI-04,Children's data leakage incidents,Number of unauthorized exposures of images or PII,0,Continuous,[PRIVACY-LEAD],Incident log,6,,,,,,,,,,
+KPI-05,AIIA and controls update,"Formal review against version changes in the programming environment, vendors or ISO/IEC standards",1 review per semester,Semiannual,[PRIVACY-LEAD],AIIA assessments and their review log,4.1.3,,,,,,,,,,

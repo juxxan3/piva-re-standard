@@ -1,6 +1,6 @@
 # Ficha de Evaluación de Impacto de IA (AIIA)
 
-> Plantilla de PIVA-RE 1.0.0 (cláusula 4.1.3), alineada a ISO/IEC 42001:2023 (cl. 6.1.4 y 8.4) e ISO/IEC 42005:2025. Licencia CC BY-SA 4.0.
+> Plantilla de PIVA-RE 1.0 (versión de documento 1.1.0, cláusula 4.1.3), alineada a ISO/IEC 42001:2023 (cl. 6.1.4 y 8.4) e ISO/IEC 42005:2025. Licencia CC BY-SA 4.0.
 >
 > **Uso:** `[RESPONSABLE-PRIVACIDAD]` completa una ficha por cohorte, curso intensivo o campamento **antes de abrir inscripciones**, y la somete a aprobación de `[DIRECCIÓN-ACADÉMICA]`. Guarda las fichas completas en un repositorio interno, nunca en uno público. No incluyas nombres ni imágenes de estudiantes.
 
@@ -46,7 +46,7 @@
 | | | | | | | | | |
 | | | | | | | | | |
 
-Para cada extensión de Nivel 2 adjunta la revisión de términos de servicio para menores, política de retención y ubicación de servidores (cláusula 4.1.2).
+Para cada extensión de Nivel 2 adjunta la revisión de términos de servicio para menores, política de retención y ubicación de servidores (cláusula 4.1.2). En implementaciones en EE. UU., registra además si el proveedor actúa como operador COPPA y si recibe registros educativos según FERPA (ver Anexo D).
 
 - [ ] Todas las extensiones usadas están en la lista blanca del curso.
 - [ ] Las extensiones de Nivel 2 tienen aprobación escrita de `[DIRECCIÓN-ACADÉMICA]`.

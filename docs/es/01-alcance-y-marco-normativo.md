@@ -1,6 +1,6 @@
 # 01 · Alcance y marco normativo
 
-> **PIVA-RE 1.0.0 · Edición Abierta · Diciembre 2026** · Licencia [CC BY-SA 4.0](../LICENSE)
+> **PIVA-RE 1.0 · v1.1.0 · Edición Bilingüe (EN / ES) · Diciembre 2026** · Licencia [CC BY-SA 4.0](../../LICENSE) · 🌐 [English](../en/01-scope-and-normative-framework.md) | Español
 
 Qué cubre PIVA-RE, cómo se adapta a cada institución y en qué normas ISO/IEC se apoya.
 
@@ -16,7 +16,7 @@ Este estándar usa las siguientes formas verbales para distinguir el grado de ex
 | **DEBERÍA / se recomienda** | Recomendación. Una desviación es aceptable si se justifica y documenta. |
 | **PUEDE** | Opción permitida, sin obligación. |
 
-Las secciones marcadas como *informativas* (por ejemplo, el Anexo A) ofrecen ejemplos y orientación; no agregan requisitos. Las referencias a plataformas comerciales (mBot, mBlock 5, Bee-Bot, micro:bit, Arduino, ESP32 y extensiones de cámara o IA) son **ejemplos de implementación de referencia**: los controles aplican por igual a cualquier kit o entorno equivalente.
+Las secciones marcadas como *informativas* (por ejemplo, los Anexos A y D) ofrecen ejemplos y orientación; no agregan requisitos. Las referencias a plataformas comerciales (mBot, mBlock 5, Bee-Bot, micro:bit, Arduino, ESP32 y extensiones de cámara o IA) son **ejemplos de implementación de referencia**: los controles aplican por igual a cualquier kit o entorno equivalente.
 
 ### Marcadores de adaptación
 
@@ -34,7 +34,7 @@ Al adoptar el estándar, la institución reemplaza los siguientes marcadores en 
 
 ### Aviso de independencia
 
-PIVA-RE es una iniciativa independiente. No está afiliada, patrocinada ni avalada por ISO, IEC ni por los fabricantes de las plataformas citadas. Las referencias a cláusulas y controles de normas ISO/IEC indican alineación y no reproducen su texto; para auditorías y certificaciones se DEBE consultar la edición oficial de cada norma. Adoptar PIVA-RE no equivale a obtener una certificación, y este documento no constituye asesoría legal: cada institución DEBE contrastarlo con la legislación de protección de datos y de menores aplicable en su jurisdicción. Las marcas mencionadas pertenecen a sus respectivos titulares.
+PIVA-RE es una iniciativa independiente. No está afiliada, patrocinada ni avalada por ISO, IEC, el NIST, la Comisión Federal de Comercio (FTC), el Departamento de Educación de EE. UU. ni por los fabricantes de las plataformas citadas. Las referencias a cláusulas y controles de normas ISO/IEC indican alineación y no reproducen su texto; para auditorías y certificaciones se DEBE consultar la edición oficial de cada norma. Adoptar PIVA-RE no equivale a obtener una certificación, y este documento no constituye asesoría legal: cada institución DEBE contrastarlo con la legislación de protección de datos y de menores aplicable en su jurisdicción. Las marcas mencionadas pertenecen a sus respectivos titulares.
 
 ## 1. Objeto, alcance y diagnóstico del ecosistema
 
@@ -123,4 +123,4 @@ Solo las normas de la sección 2.2 permiten la certificación de un sistema de g
 ---
 
 <!-- nav -->
-[← Anterior: Protocolo completo](00-protocolo-completo.md) | [Índice](../README.md) | [Siguiente: Privacidad de menores e IA →](02-privacidad-menores-e-ia.md)
+[← Anterior: Protocolo completo](00-protocolo-completo.md) | [Índice](../../README.es.md) | [Siguiente: Privacidad de menores e IA →](02-privacidad-menores-e-ia.md)

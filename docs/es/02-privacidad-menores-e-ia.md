@@ -1,6 +1,6 @@
 # 02 · Privacidad de menores e IA
 
-> **PIVA-RE 1.0.0 · Edición Abierta · Diciembre 2026** · Licencia [CC BY-SA 4.0](../LICENSE)
+> **PIVA-RE 1.0 · v1.1.0 · Edición Bilingüe (EN / ES) · Diciembre 2026** · Licencia [CC BY-SA 4.0](../../LICENSE) · 🌐 [English](../en/02-child-privacy-and-ai.md) | Español
 
 Controles que protegen la imagen, la voz y los datos personales de los estudiantes cuando se usan extensiones de IA y visión artificial.
 
@@ -40,4 +40,4 @@ Si una práctica avanzada involucra reconocimiento de gestos manuales o expresio
 ---
 
 <!-- nav -->
-[← Anterior: Alcance y marco normativo](01-alcance-y-marco-normativo.md) | [Índice](../README.md) | [Siguiente: Seguridad técnica del laboratorio →](03-seguridad-tecnica-laboratorio.md)
+[← Anterior: Alcance y marco normativo](01-alcance-y-marco-normativo.md) | [Índice](../../README.es.md) | [Siguiente: Seguridad técnica del laboratorio →](03-seguridad-tecnica-laboratorio.md)

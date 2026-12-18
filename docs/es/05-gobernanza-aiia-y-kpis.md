@@ -1,6 +1,6 @@
 # 05 · Gobernanza, AIIA y KPIs
 
-> **PIVA-RE 1.0.0 · Edición Abierta · Diciembre 2026** · Licencia [CC BY-SA 4.0](../LICENSE)
+> **PIVA-RE 1.0 · v1.1.0 · Edición Bilingüe (EN / ES) · Diciembre 2026** · Licencia [CC BY-SA 4.0](../../LICENSE) · 🌐 [English](../en/05-governance-aiia-and-kpis.md) | Español
 
 Roles, evaluación de impacto, matriz de riesgos, indicadores y adopción formal del protocolo.
 
@@ -39,7 +39,7 @@ Antes de abrir inscripciones (cursos regulares, cursos intensivos o campamentos)
 4. Usos indebidos previsibles.
 5. Medidas de mitigación sobre derechos y seguridad.
 
-Plantilla lista para usar: [`ficha-aiia-plantilla.md`](../templates/ficha-aiia-plantilla.md).
+Plantilla lista para usar: [`ficha-aiia-plantilla.md`](../../templates/es/ficha-aiia-plantilla.md).
 
 ## 5. Matriz de evaluación y tratamiento de riesgos (ISO/IEC 23894:2023)
 
@@ -66,7 +66,7 @@ Para demostrar la eficacia operativa del protocolo ante padres de familia, insti
 | Incidentes de fuga de datos de menores | Número de exposiciones no autorizadas de imágenes o PII | 0 | Continua |
 | Actualización de ficha AIIA y controles | Revisión formal frente a cambios de versión del entorno de programación, de proveedores o de normas ISO/IEC | 1 revisión por semestre | Semestral |
 
-El seguimiento trimestral se registra en [`matriz-kpis-trimestral.csv`](../templates/matriz-kpis-trimestral.csv). Todo KPI por debajo de su meta genera una acción correctiva conforme a la sección 6.5.
+El seguimiento trimestral se registra en [`matriz-kpis-trimestral.csv`](../../templates/es/matriz-kpis-trimestral.csv). Todo KPI por debajo de su meta genera una acción correctiva conforme a la sección 6.5.
 
 ## 8. Control de aprobación y adopción formal
 
@@ -78,9 +78,9 @@ El presente protocolo entra en vigor a partir de su firma y aprobación por `[DI
 | **Revisado por:** Auditor interno independiente | | | |
 | **Aprobado por:** `[DIRECCIÓN-ACADÉMICA]` — `[INSTITUCIÓN]` | | | |
 
-Acta lista para usar: [`acta-adopcion-institucional.md`](../templates/acta-adopcion-institucional.md).
+Acta lista para usar: [`acta-adopcion-institucional.md`](../../templates/es/acta-adopcion-institucional.md).
 
 ---
 
 <!-- nav -->
-[← Anterior: Operación, cierre e incidentes](04-operacion-cierre-e-incidentes.md) | [Índice](../README.md) | [Siguiente: Plantillas →](../templates/ficha-aiia-plantilla.md)
+[← Anterior: Operación, cierre e incidentes](04-operacion-cierre-e-incidentes.md) | [Índice](../../README.es.md) | [Siguiente: Mapeo a marcos de EE. UU. →](06-mapeo-marcos-eeuu.md)

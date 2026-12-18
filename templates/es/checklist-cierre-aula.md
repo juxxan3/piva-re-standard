@@ -1,6 +1,6 @@
 # Checklist de cierre de aula — sesiones con cámaras, IA y robots
 
-> Plantilla de PIVA-RE 1.0.0 (cláusulas 4.2, 4.3 y 4.4). Licencia CC BY-SA 4.0.
+> Plantilla de PIVA-RE 1.0 (versión de documento 1.1.0, cláusulas 4.2, 4.3 y 4.4). Licencia CC BY-SA 4.0.
 >
 > **Uso:** el instructor completa una lista por sesión y la archiva en la bitácora interna de sanitización. No escribas nombres de estudiantes en esta hoja: usa la referencia interna de la bitácora estación–estudiante.
 

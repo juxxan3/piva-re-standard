@@ -1,6 +1,6 @@
 # Acta de adopción institucional de PIVA-RE 1.0
 
-> Plantilla de PIVA-RE 1.0.0 (sección 8). Licencia CC BY-SA 4.0.
+> Plantilla de PIVA-RE 1.0 (versión de documento 1.1.0, sección 8). Licencia CC BY-SA 4.0.
 >
 > **Uso:** complétala en la copia interna de la institución y guárdala firmada junto con el protocolo adaptado. No la publiques con datos reales.
 
@@ -10,7 +10,7 @@
 |---|---|
 | Institución | `[INSTITUCIÓN]` |
 | Código interno del protocolo | `[INSTITUCIÓN]-PRO-IAV-001` |
-| Versión del estándar adoptada | PIVA-RE 1.0.0 (Edición Abierta, diciembre de 2026) |
+| Versión del estándar adoptada | PIVA-RE 1.0, versión de documento 1.1.0 (Edición Bilingüe, diciembre de 2026) |
 | Laboratorios y programas dentro del alcance | |
 | Niveles educativos dentro del alcance | |
 | Fecha de entrada en vigor | |
@@ -46,7 +46,7 @@ Registra aquí los valores de los marcadores en la copia interna (nunca en un re
 | `[RED-LAB-AISLADA]` | | |
 | `[SUBRED-AULA]` | | |
 | `[CUENTA-ESTACION-AULA]` y `[DOMINIO-INSTITUCIONAL]` | | |
-| Legislación nacional de protección de datos y de menores aplicable | | |
+| Legislación nacional de protección de datos y de menores aplicable (en EE. UU., ver Anexo D: COPPA, FERPA y ley estatal) | | |
 | Plazo de notificación a padres o tutores (máximo 24 a 72 horas, sección 6.4) | | |
 | Otras desviaciones | | |
 

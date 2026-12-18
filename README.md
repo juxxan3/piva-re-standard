@@ -1,138 +1,145 @@
-# PIVA-RE 1.0 — Estándar Abierto de Ciberseguridad, Privacidad y Gobernanza de IA para Laboratorios de Robótica Educativa
+🌐 **English** | [Español](README.es.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.0.0-1f6feb)](CHANGELOG.md)
-[![Licencia: CC BY-SA 4.0](https://img.shields.io/badge/licencia-CC%20BY--SA%204.0-lightgrey)](LICENSE)
-[![Marco normativo](https://img.shields.io/badge/marco-ISO%2FIEC%2042001%20%C2%B7%2027701%20%C2%B7%2027001%20%C2%B7%2027090-0b7285)](docs/01-alcance-y-marco-normativo.md)
-[![Idioma: español](https://img.shields.io/badge/idioma-espa%C3%B1ol-c92a2a)](README.md)
-[![Release](https://img.shields.io/github/v/release/juxxan3/piva-re-standard?label=release)](https://github.com/juxxan3/piva-re-standard/releases)
+# PIVA-RE 1.0 — Privacy, Cybersecurity & AI Governance Protocol for Educational Robotics
 
-**PIVA-RE 1.0** (Protocolo de Privacidad, Ciberseguridad y Gobernanza de IA para Laboratorios de Robótica Educativa) es un estándar abierto y operativo para escuelas y colegios K-12 que enseñan robótica con inteligencia y visión artificial. Edición Abierta (*Open Framework*) · versión 1.0.0 · diciembre de 2026.
+[![Version](https://img.shields.io/badge/version-v1.1.0-1f6feb)](CHANGELOG.md)
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)](LICENSE)
+[![Aligned with ISO/IEC + NIST](https://img.shields.io/badge/aligned-ISO%2FIEC%20%2B%20NIST-0b7285)](docs/en/06-us-framework-crosswalk.md)
+[![Languages: EN | ES](https://img.shields.io/badge/lang-EN%20%7C%20ES-c92a2a)](README.es.md)
 
-## Resumen ejecutivo
+**PIVA-RE 1.0** (Privacy, Cybersecurity & AI Governance Protocol for Educational Robotics) is an open, operational standard for K-12 schools that teach robotics with artificial intelligence and computer vision. Bilingual Edition (EN / ES) · document version 1.1.0 · December 2026.
 
-Los laboratorios escolares de robótica ya usan cámaras web, clasificadores visuales entrenados en vivo y robots conectados por Bluetooth o Wi-Fi. Eso crea tres riesgos que la mayoría de las escuelas no gestiona de forma explícita:
+**Download the PDFs** (attached to the [v1.1.0 release](https://github.com/juxxan3/piva-re-standard/releases/tag/v1.1.0)):
+[PIVA-RE-1.0-Open-Standard-EN.pdf](https://github.com/juxxan3/piva-re-standard/releases/tag/v1.1.0) · [PIVA-RE-1.0-Open-Standard-ES.pdf](https://github.com/juxxan3/piva-re-standard/releases/tag/v1.1.0)
 
-1. **Imágenes y datos biométricos de menores** que viajan a servicios en la nube o quedan guardados dentro de los archivos de proyecto.
-2. **Modelos de IA sesgados o envenenados** que hacen que un robot se mueva de forma impredecible.
-3. **Redes y cuentas de aula vulnerables**, con kits que pueden ser secuestrados y un camino desde el aula hacia la red administrativa.
+## Executive summary
 
-PIVA-RE convierte las normas ISO/IEC de gestión de IA, privacidad y seguridad de la información en **controles concretos de aula**: qué extensiones se permiten, cómo se configura la red, qué hace el docente al cerrar cada sesión, cómo se responde a un incidente y qué indicadores demuestran que todo funciona. Es **agnóstico de hardware**: mBot con mBlock 5, Bee-Bot, micro:bit, Arduino, ESP32 y las extensiones de cámara o IA aparecen solo como implementaciones de referencia.
+K-12 robotics labs already use webcams, classifiers trained live in class and robots connected over Bluetooth or Wi-Fi. That creates three risks that most schools do not manage explicitly:
 
-## Capas de protección
+1. **Images and biometric data of children** that travel to cloud services or stay stored inside project files.
+2. **Biased or poisoned AI models** that make a robot move unpredictably.
+3. **Weak classroom networks and accounts**, with kits that can be hijacked and a path from the classroom to the administrative network.
+
+PIVA-RE turns ISO/IEC standards for AI management, privacy and information security into **concrete classroom controls**: which extensions are allowed, how the network is set up, what the teacher does at the end of every session (Classroom Teardown), how to run Incident Response and which indicators prove that it all works. It is **hardware-agnostic**: mBot with mBlock 5, Bee-Bot, micro:bit, Arduino, ESP32 and camera or AI extensions appear only as reference implementations. An informative crosswalk maps every control to **NIST AI RMF 1.0, NIST CSF 2.0, COPPA and FERPA**.
+
+## Layers of protection
 
 ```mermaid
 flowchart TB
-    subgraph L1["Capa 1 · Privacidad de menores e IA"]
+    subgraph L1["Layer 1 · Child privacy and AI"]
         direction LR
-        P1["Consentimiento parental verificable"]
-        P2["No-biometría por defecto"]
-        P3["Extensiones Nivel 1 local / Nivel 2 restringido"]
-        P4["Gobernanza de proveedores"]
+        P1["Verifiable parental consent"]
+        P2["No biometrics by default"]
+        P3["Tier 1 local / Tier 2 restricted extensions"]
+        P4["Vendor governance"]
     end
-    subgraph L2["Capa 2 · Seguridad física y de red de los kits"]
+    subgraph L2["Layer 2 · Physical and network security of the kits"]
         direction LR
-        S1["Red de laboratorio aislada y filtrado DNS"]
-        S2["Cuentas genéricas por estación"]
-        S3["Cubiertas físicas de cámara"]
-        S4["USB o dongle 1 a 1 e inventario"]
-        S5["Fail-Safe del robot"]
+        S1["Isolated lab network and DNS filtering"]
+        S2["Generic accounts per workstation"]
+        S3["Physical webcam shutters"]
+        S4["USB or 1:1 dongle and inventory"]
+        S5["Robot Fail-Safe"]
     end
-    subgraph L3["Capa 3 · Cierre de aula e incidentes"]
+    subgraph L3["Layer 3 · Classroom Teardown and incidents"]
         direction LR
-        C1["Sanitización post-clase"]
-        C2["Verificación de entregables"]
-        C3["Respuesta a incidentes en 5 fases"]
+        C1["Post-session sanitization"]
+        C2["Take-home file check"]
+        C3["Five-phase Incident Response"]
     end
-    subgraph L4["Capa 4 · Gobernanza AIIA y KPIs"]
+    subgraph L4["Layer 4 · AIIA governance and KPIs"]
         direction LR
-        G1["Roles RACI y competencia"]
-        G2["Ficha AIIA"]
-        G3["Matriz de riesgos"]
-        G4["KPIs y auditoría trimestral"]
+        G1["RACI roles and competence"]
+        G2["AI Impact Assessment"]
+        G3["Risk matrix"]
+        G4["KPIs and quarterly audit"]
     end
-    E(["Estudiantes K-12 y sus datos"])
-    L4 -->|"gobierna"| L1
-    L1 -->|"se aplica en"| L2
-    L2 -->|"se verifica en"| L3
-    L3 -.->|"lecciones aprendidas: PHVA"| L4
-    L1 ==>|"protege"| E
-    L2 ==>|"protege"| E
-    L3 ==>|"protege"| E
+    E(["K-12 students and their data"])
+    L4 -->|"governs"| L1
+    L1 -->|"is applied in"| L2
+    L2 -->|"is verified in"| L3
+    L3 -.->|"lessons learned: PDCA"| L4
+    L1 ==>|"protects"| E
+    L2 ==>|"protects"| E
+    L3 ==>|"protects"| E
 ```
 
-## Alineación normativa
+## Normative alignment
 
-| Norma | Tipo | Propósito dentro de PIVA-RE |
+| Standard | Type | Purpose within PIVA-RE |
 |---|---|---|
-| ISO/IEC 42001:2023 | Requisitos · certificable | Gobernanza del módulo de IA: política, roles, supervisión humana, evaluación de impacto y trazabilidad de modelos. |
-| ISO/IEC 27701:2025 | Requisitos · certificable | Privacidad de PII de menores: roles Responsable/Encargado, consentimiento, minimización y transferencias a la nube. |
-| ISO/IEC 27001:2022 | Requisitos · certificable | Marco base de gestión de riesgos de seguridad, control de accesos, endurecimiento y mejora continua. |
-| ISO/IEC 27090:2026 | Guía técnica | Amenazas propias de la IA: envenenamiento de datos, evasión adversarial y riesgos en APIs de terceros. |
-| ISO/IEC 42005:2025 | Guía metodológica | Metodología de la ficha AIIA antes de cada cohorte. |
-| ISO/IEC 23894:2023 | Guía metodológica | Identificación, análisis y tratamiento de riesgos de IA (matriz de riesgos). |
-| ISO/IEC 24745:2022 | Guía / requisitos técnicos | Protección de información biométrica en prácticas excepcionales con rostros o gestos. |
-| ISO/IEC 27002:2022 | Guía de controles | Controles 5.9, 5.16, 8.10, 8.15, 8.19, 8.22 y 8.23 aplicados al laboratorio. |
-| ISO/IEC 27035-1:2023 | Guía metodológica | Ciclo de gestión de incidentes en cinco fases. |
+| ISO/IEC 42001:2023 | Requirements · certifiable | Governance of the AI module: policy, roles, human oversight, impact assessment and model traceability. |
+| ISO/IEC 27701:2025 | Requirements · certifiable | Privacy of children's PII: PII Controller and Processor roles, consent, Data Minimization and cloud transfers. |
+| ISO/IEC 27001:2022 | Requirements · certifiable | Baseline for security risk management, access control, hardening and continual improvement. |
+| ISO/IEC 27090:2026 | Technical guidance | AI-specific threats: data poisoning, adversarial evasion and third-party API risks. |
+| ISO/IEC 42005:2025 | Methodological guidance | Method for the AI Impact Assessment (AIIA) before each cohort. |
+| ISO/IEC 23894:2023 | Methodological guidance | Identification, analysis and treatment of AI risks (risk matrix). |
+| ISO/IEC 24745:2022 | Guidance / technical requirements | Biometric Template Protection in exceptional activities with faces or gestures. |
+| ISO/IEC 27002:2022 | Controls guidance | Controls 5.9, 5.16, 8.10, 8.15, 8.19, 8.22 and 8.23 applied to the lab. |
+| ISO/IEC 27035-1:2023 | Methodological guidance | Five-phase incident management cycle. |
 
-Solo las tres primeras permiten certificar un sistema de gestión. PIVA-RE no está afiliado a ISO ni a IEC y no reproduce el texto de sus normas.
+Only the first three allow certification of a management system. PIVA-RE is not affiliated with ISO or IEC and does not reproduce the text of their standards.
 
-## Índice
+**U.S. alignment (informative):** [NIST AI RMF 1.0 · NIST CSF 2.0 · COPPA · FERPA crosswalk](docs/en/06-us-framework-crosswalk.md). *Informative Crosswalk — Not Legal Advice.*
 
-**Documentación**
+## Index
 
-| Documento | Contenido |
+**Documentation**
+
+| Document | Contents |
 |---|---|
-| [00 · Protocolo completo](docs/00-protocolo-completo.md) | El estándar íntegro en un solo documento. |
-| [01 · Alcance y marco normativo](docs/01-alcance-y-marco-normativo.md) | Objeto, alcance, diagnóstico, normas, marcadores y glosario. |
-| [02 · Privacidad de menores e IA](docs/02-privacidad-menores-e-ia.md) | Clasificación de extensiones, proveedores, consentimiento y no-biometría. |
-| [03 · Seguridad técnica del laboratorio](docs/03-seguridad-tecnica-laboratorio.md) | Red, cuentas, cámaras, kits, software, *Fail-Safe* e implementaciones de referencia. |
-| [04 · Operación, cierre e incidentes](docs/04-operacion-cierre-e-incidentes.md) | Sanitización post-clase y respuesta a incidentes. |
-| [05 · Gobernanza, AIIA y KPIs](docs/05-gobernanza-aiia-y-kpis.md) | RACI, evaluación de impacto, matriz de riesgos, KPIs y adopción. |
+| [00 · Full protocol](docs/en/00-full-protocol.md) | The complete standard in a single document. |
+| [01 · Scope and normative framework](docs/en/01-scope-and-normative-framework.md) | Purpose, scope, assessment, standards, placeholders and glossary. |
+| [02 · Child privacy and AI](docs/en/02-child-privacy-and-ai.md) | Extension tiers, vendors, consent and no biometrics by default. |
+| [03 · Lab technical security](docs/en/03-lab-technical-security.md) | Network, accounts, cameras, kits, software, *Fail-Safe* and reference implementations. |
+| [04 · Operations, Teardown and incidents](docs/en/04-operations-teardown-and-incidents.md) | Classroom Teardown and Incident Response. |
+| [05 · Governance, AIIA and KPIs](docs/en/05-governance-aiia-and-kpis.md) | RACI, impact assessment, risk matrix, KPIs and adoption. |
+| [06 · U.S. framework crosswalk](docs/en/06-us-framework-crosswalk.md) | Mapping to NIST AI RMF 1.0, NIST CSF 2.0, COPPA and FERPA. |
 
-**Plantillas**
+**Templates**
 
-| Plantilla | Uso |
+| Template | Use |
 |---|---|
-| [Ficha AIIA](templates/ficha-aiia-plantilla.md) | Evaluación de impacto de IA antes de cada cohorte (alineada a ISO/IEC 42005:2025). |
-| [Checklist de cierre de aula](templates/checklist-cierre-aula.md) | Lista de verificación del docente al terminar cada sesión. |
-| [Matriz de KPIs trimestral](templates/matriz-kpis-trimestral.csv) | Seguimiento Q1–Q4 de los cinco indicadores. |
-| [Acta de adopción institucional](templates/acta-adopcion-institucional.md) | Aprobación y firmas de la institución adoptante. |
+| [AIIA assessment](templates/en/aiia-assessment-template.md) | AI Impact Assessment before each cohort (aligned with ISO/IEC 42005:2025). |
+| [Classroom Teardown checklist](templates/en/classroom-teardown-checklist.md) | Checklist for the teacher at the end of every session. |
+| [Quarterly KPIs matrix](templates/en/quarterly-kpis-matrix.csv) | Q1–Q4 tracking of the five indicators. |
+| [Institutional adoption charter](templates/en/institutional-adoption-charter.md) | Approval and signatures of the adopting institution. |
 
-**Proyecto:** [CHANGELOG](CHANGELOG.md) · [Cómo contribuir](CONTRIBUTING.md) · [Política de seguridad](SECURITY.md) · [Licencia](LICENSE) · [Cita](CITATION.cff)
+**Project:** [CHANGELOG](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md) · [License](LICENSE) · [Citation](CITATION.cff) · [Español](README.es.md)
 
-## Cómo adoptar PIVA-RE 1.0 en tu colegio en 5 pasos
+## Adopt PIVA-RE 1.0 in your school in 5 steps
 
-1. **Nombra los roles y adapta los marcadores.** Designa a `[DIRECCIÓN-ACADÉMICA]`, `[RESPONSABLE-PRIVACIDAD]`, instructores y un auditor interno independiente (sección 3). Reemplaza los marcadores en tu copia interna, nunca en un repositorio público.
-2. **Evalúa antes de abrir inscripciones.** Clasifica cada extensión de IA en Nivel 1 o Nivel 2, revisa a los proveedores, completa la [ficha AIIA](templates/ficha-aiia-plantilla.md) y la matriz de riesgos (secciones 4.1 y 5).
-3. **Recoge el consentimiento parental** y prepara una alternativa pedagógica sin cámara para quien no lo otorgue (sección 4.1.4).
-4. **Endurece el laboratorio y opera con método.** Red aislada, cuentas genéricas, cubiertas de cámara, inventario de kits y lista blanca de software (sección 4.2). Usa el [checklist de cierre](templates/checklist-cierre-aula.md) en cada sesión.
-5. **Mide, firma y mejora.** Registra los [KPIs trimestrales](templates/matriz-kpis-trimestral.csv), firma el [acta de adopción](templates/acta-adopcion-institucional.md), revisa la ficha AIIA cada semestre y el protocolo cada año.
+1. **Name the roles and adapt the placeholders.** Appoint `[ACADEMIC-LEADERSHIP]`, `[PRIVACY-LEAD]`, instructors and an independent internal auditor (section 3). Replace the placeholders in your internal copy, never in a public repository.
+2. **Assess before enrollment opens.** Classify each AI extension as Tier 1 or Tier 2, review vendors, and complete the [AIIA assessment](templates/en/aiia-assessment-template.md) and the risk matrix (sections 4.1 and 5). In the U.S., use the [crosswalk](docs/en/06-us-framework-crosswalk.md) to locate COPPA and FERPA evidence.
+3. **Collect parental consent** and prepare a camera-free learning alternative for families who do not give it (section 4.1.4).
+4. **Harden the lab and operate with method.** Isolated network, generic accounts, webcam shutters, kit inventory and a software allowlist (section 4.2). Use the [Classroom Teardown checklist](templates/en/classroom-teardown-checklist.md) at every session.
+5. **Measure, sign and improve.** Record the [quarterly KPIs](templates/en/quarterly-kpis-matrix.csv), sign the [adoption charter](templates/en/institutional-adoption-charter.md), review the AIIA every semester and the protocol every year.
 
-## Cómo citar este estándar
+## How to Cite
 
-GitHub muestra el botón **Cite this repository** a partir de [`CITATION.cff`](CITATION.cff).
+GitHub shows the **Cite this repository** button from [`CITATION.cff`](CITATION.cff).
 
-**APA (7.ª ed.)**
+**APA (7th ed.)**
 
-> Moreno Caceres, J. J. (2026). *PIVA-RE 1.0: Protocolo abierto de ciberseguridad, privacidad y gobernanza de IA para laboratorios de robótica educativa* (Versión 1.0.0) [Estándar abierto]. GitHub. https://github.com/juxxan3/piva-re-standard
+> Moreno Caceres, J. J. (2026). *PIVA-RE 1.0: Privacy, cybersecurity & AI governance protocol for educational robotics* (Version 1.1.0) [Open standard]. GitHub. https://github.com/juxxan3/piva-re-standard
 
 **BibTeX**
 
 ```bibtex
 @techreport{piva-re-2026,
   author      = {Moreno Caceres, Juan Jeremias},
-  title       = {{PIVA-RE 1.0}: Protocolo Abierto de Ciberseguridad, Privacidad y Gobernanza de {IA} para Laboratorios de Rob{\'o}tica Educativa},
-  type        = {Est{\'a}ndar abierto},
-  number      = {Versi{\'o}n 1.0.0},
+  title       = {{PIVA-RE 1.0}: Privacy, Cybersecurity \& {AI} Governance Protocol for Educational Robotics},
+  type        = {Open standard},
+  number      = {Version 1.1.0},
   year        = {2026},
   month       = dec,
   url         = {https://github.com/juxxan3/piva-re-standard},
-  note        = {Edici{\'o}n Abierta. Licencia CC BY-SA 4.0}
+  note        = {Bilingual Edition (EN / ES). License CC BY-SA 4.0}
 }
 ```
 
-## Licencia
+## License
 
-Este estándar se publica bajo la licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](LICENSE). Puedes copiarlo, adaptarlo y usarlo con fines comerciales, siempre que des crédito y compartas tus adaptaciones bajo la misma licencia. Para la atribución, usa la cita de arriba e indica si hiciste cambios.
+This standard is published under the [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE) license. You may copy, adapt and use it, including commercially, as long as you give credit and share your adaptations under the same license. For attribution, use the citation above and state whether you made changes.
 
-Las marcas mencionadas (por ejemplo, mBot, mBlock, Bee-Bot, micro:bit, Arduino y ESP32) pertenecen a sus respectivos titulares y se citan solo como ejemplos de implementación.
+Trademarks mentioned (for example, mBot, mBlock, Bee-Bot, micro:bit, Arduino and ESP32) belong to their respective owners and are cited only as implementation examples.

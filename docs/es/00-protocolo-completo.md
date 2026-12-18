@@ -1,10 +1,10 @@
 # PIVA-RE 1.0 — Protocolo completo
 
-> **PIVA-RE 1.0.0 · Edición Abierta · Diciembre 2026** · Licencia [CC BY-SA 4.0](../LICENSE)
+> **PIVA-RE 1.0 · v1.1.0 · Edición Bilingüe (EN / ES) · Diciembre 2026** · Licencia [CC BY-SA 4.0](../../LICENSE) · 🌐 [English](../en/00-full-protocol.md) | Español
 
 **Estándar Abierto de Ciberseguridad, Privacidad y Gobernanza de IA para Laboratorios de Robótica Educativa**
 
-Protocolo Internacional de Seguridad, Privacidad y Gobernanza para Inteligencia y Visión Artificial en Robótica Educativa (PIVA-RE 1.0). Versión 1.0.0, Edición Abierta.
+Protocolo Internacional de Seguridad, Privacidad y Gobernanza para Inteligencia y Visión Artificial en Robótica Educativa (PIVA-RE 1.0). Versión de documento 1.1.0, Edición Bilingüe (EN / ES).
 
 ## Contenido
 
@@ -20,6 +20,7 @@ Protocolo Internacional de Seguridad, Privacidad y Gobernanza para Inteligencia 
 - Anexo A (informativo). Implementaciones de referencia por plataforma
 - Anexo B. Referencias normativas
 - Anexo C. Glosario
+- Anexo D (informativo). Mapeo a marcos de EE. UU.
 
 ## Prefacio
 
@@ -27,14 +28,15 @@ Protocolo Internacional de Seguridad, Privacidad y Gobernanza para Inteligencia 
 
 | Campo | Especificación |
 |---|---|
-| Identificador | PIVA-RE 1.0.0 |
+| Identificador | PIVA-RE 1.0 · versión de documento 1.1.0 |
 | Título | PIVA-RE 1.0: Protocolo Abierto de Ciberseguridad, Privacidad y Gobernanza de IA para Laboratorios de Robótica Educativa |
-| Edición | Edición Abierta (*Open Framework*) — Diciembre 2026 |
+| Edición | Edición Bilingüe (EN / ES) del marco abierto (*Open Framework*) · Diciembre 2026 |
 | Naturaleza | Estándar operativo de adopción voluntaria. Una vez adoptado y firmado por una institución, sus requisitos son de cumplimiento obligatorio para el personal dentro del alcance. |
 | Alcance técnico | Prácticas de inteligencia y visión artificial en laboratorios escolares de robótica educativa (K-12), con marco agnóstico de hardware. |
-| Marco de referencia | Normas de requisitos: ISO/IEC 42001:2023, ISO/IEC 27701:2025, ISO/IEC 27001:2022. Guías técnicas y metodológicas: ISO/IEC 27090:2026, ISO/IEC 42005:2025, ISO/IEC 23894:2023, ISO/IEC 24745:2022, ISO/IEC 27002:2022, ISO/IEC 27035-1:2023. |
+| Marco de referencia | Normas de requisitos: ISO/IEC 42001:2023, ISO/IEC 27701:2025, ISO/IEC 27001:2022. Guías técnicas y metodológicas: ISO/IEC 27090:2026, ISO/IEC 42005:2025, ISO/IEC 23894:2023, ISO/IEC 24745:2022, ISO/IEC 27002:2022, ISO/IEC 27035-1:2023. Alineación con EE. UU. (informativa, Anexo D): NIST AI RMF 1.0, NIST CSF 2.0, COPPA y FERPA. |
 | Código para la institución adoptante | `[INSTITUCIÓN]-PRO-IAV-001` (sugerido) |
-| Vigencia | Versión 1.0.0. Revisión anual obligatoria, y extraordinaria ante cambios relevantes de normas, plataformas o proveedores. |
+| Vigencia | Versión de documento 1.1.0. Revisión anual obligatoria, y extraordinaria ante cambios relevantes de normas, plataformas o proveedores. |
+| Idiomas | Inglés y español. Ambas ediciones son equivalentes; si difieren, prevalece el texto en español, idioma original del estándar. |
 | Licencia | Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0) |
 
 ### Convenciones de redacción
@@ -47,7 +49,7 @@ Este estándar usa las siguientes formas verbales para distinguir el grado de ex
 | **DEBERÍA / se recomienda** | Recomendación. Una desviación es aceptable si se justifica y documenta. |
 | **PUEDE** | Opción permitida, sin obligación. |
 
-Las secciones marcadas como *informativas* (por ejemplo, el Anexo A) ofrecen ejemplos y orientación; no agregan requisitos. Las referencias a plataformas comerciales (mBot, mBlock 5, Bee-Bot, micro:bit, Arduino, ESP32 y extensiones de cámara o IA) son **ejemplos de implementación de referencia**: los controles aplican por igual a cualquier kit o entorno equivalente.
+Las secciones marcadas como *informativas* (por ejemplo, los Anexos A y D) ofrecen ejemplos y orientación; no agregan requisitos. Las referencias a plataformas comerciales (mBot, mBlock 5, Bee-Bot, micro:bit, Arduino, ESP32 y extensiones de cámara o IA) son **ejemplos de implementación de referencia**: los controles aplican por igual a cualquier kit o entorno equivalente.
 
 ### Marcadores de adaptación
 
@@ -65,7 +67,7 @@ Al adoptar el estándar, la institución reemplaza los siguientes marcadores en 
 
 ### Aviso de independencia
 
-PIVA-RE es una iniciativa independiente. No está afiliada, patrocinada ni avalada por ISO, IEC ni por los fabricantes de las plataformas citadas. Las referencias a cláusulas y controles de normas ISO/IEC indican alineación y no reproducen su texto; para auditorías y certificaciones se DEBE consultar la edición oficial de cada norma. Adoptar PIVA-RE no equivale a obtener una certificación, y este documento no constituye asesoría legal: cada institución DEBE contrastarlo con la legislación de protección de datos y de menores aplicable en su jurisdicción. Las marcas mencionadas pertenecen a sus respectivos titulares.
+PIVA-RE es una iniciativa independiente. No está afiliada, patrocinada ni avalada por ISO, IEC, el NIST, la Comisión Federal de Comercio (FTC), el Departamento de Educación de EE. UU. ni por los fabricantes de las plataformas citadas. Las referencias a cláusulas y controles de normas ISO/IEC indican alineación y no reproducen su texto; para auditorías y certificaciones se DEBE consultar la edición oficial de cada norma. Adoptar PIVA-RE no equivale a obtener una certificación, y este documento no constituye asesoría legal: cada institución DEBE contrastarlo con la legislación de protección de datos y de menores aplicable en su jurisdicción. Las marcas mencionadas pertenecen a sus respectivos titulares.
 
 ## 1. Objeto, alcance y diagnóstico del ecosistema
 
@@ -167,7 +169,7 @@ Antes de abrir inscripciones (cursos regulares, cursos intensivos o campamentos)
 4. Usos indebidos previsibles.
 5. Medidas de mitigación sobre derechos y seguridad.
 
-Plantilla lista para usar: [`ficha-aiia-plantilla.md`](../templates/ficha-aiia-plantilla.md).
+Plantilla lista para usar: [`ficha-aiia-plantilla.md`](../../templates/es/ficha-aiia-plantilla.md).
 
 #### 4.1.4 Consentimiento informado parental verificable (ISO/IEC 27701:2025)
 
@@ -230,7 +232,7 @@ Ningún sistema de visión artificial opera de forma autónoma sin la supervisi�
 
 ### 4.4 Fase 4: Cierre de sesión y sanitización post-clase (ISO/IEC 27002, control 8.10)
 
-Dado que los archivos de proyecto (por ejemplo, `.mblock`) y la caché del navegador pueden retener muestras de imágenes utilizadas durante el entrenamiento, al finalizar cada sesión el instructor ejecuta obligatoriamente el siguiente procedimiento de sanitización (ver [`checklist-cierre-aula.md`](../templates/checklist-cierre-aula.md)):
+Dado que los archivos de proyecto (por ejemplo, `.mblock`) y la caché del navegador pueden retener muestras de imágenes utilizadas durante el entrenamiento, al finalizar cada sesión el instructor ejecuta obligatoriamente el siguiente procedimiento de sanitización (ver [`checklist-cierre-aula.md`](../../templates/es/checklist-cierre-aula.md)):
 
 #### 4.4.1 Cierre físico de cámaras
 
@@ -300,7 +302,7 @@ Para demostrar la eficacia operativa del protocolo ante padres de familia, insti
 | Incidentes de fuga de datos de menores | Número de exposiciones no autorizadas de imágenes o PII | 0 | Continua |
 | Actualización de ficha AIIA y controles | Revisión formal frente a cambios de versión del entorno de programación, de proveedores o de normas ISO/IEC | 1 revisión por semestre | Semestral |
 
-El seguimiento trimestral se registra en [`matriz-kpis-trimestral.csv`](../templates/matriz-kpis-trimestral.csv). Todo KPI por debajo de su meta genera una acción correctiva conforme a la sección 6.5.
+El seguimiento trimestral se registra en [`matriz-kpis-trimestral.csv`](../../templates/es/matriz-kpis-trimestral.csv). Todo KPI por debajo de su meta genera una acción correctiva conforme a la sección 6.5.
 
 ## 8. Control de aprobación y adopción formal
 
@@ -312,7 +314,7 @@ El presente protocolo entra en vigor a partir de su firma y aprobación por `[DI
 | **Revisado por:** Auditor interno independiente | | | |
 | **Aprobado por:** `[DIRECCIÓN-ACADÉMICA]` — `[INSTITUCIÓN]` | | | |
 
-Acta lista para usar: [`acta-adopcion-institucional.md`](../templates/acta-adopcion-institucional.md).
+Acta lista para usar: [`acta-adopcion-institucional.md`](../../templates/es/acta-adopcion-institucional.md).
 
 ## Anexo A (informativo). Implementaciones de referencia por plataforma
 
@@ -357,7 +359,61 @@ Este anexo muestra cómo se aplican los controles a plataformas frecuentes en la
 | Responsable del tratamiento | Entidad que decide los fines y medios del tratamiento de PII (*PII Controller*); aquí, la institución adoptante. |
 | Sanitización | Eliminación verificada de imágenes, modelos, caché y proyectos temporales al cierre de cada sesión. |
 
+## Anexo D (informativo). Mapeo a marcos de EE. UU.: NIST AI RMF 1.0, NIST CSF 2.0, COPPA y FERPA
+
+> **Mapeo informativo, no es asesoría legal (*Informative Crosswalk — Not Legal Advice*).** Este anexo es una guía técnica de alineación. Muestra dónde los controles de PIVA-RE 1.0 apoyan resultados descritos en marcos y leyes de Estados Unidos. No es asesoría legal, no determina si una institución o un proveedor cumple COPPA o FERPA, y no es una certificación, atestación ni aval oficial del NIST, de la Comisión Federal de Comercio (FTC) ni del Departamento de Educación de EE. UU. Cada institución DEBE confirmar sus obligaciones con asesoría legal calificada, incluidas las leyes estatales que pueden ser más estrictas.
+
+### D.1 Cómo leer este mapeo
+
+- **NIST AI RMF 1.0** (NIST AI 100-1, enero de 2023) organiza la gestión de riesgos de IA en cuatro funciones: GOVERN, MAP, MEASURE y MANAGE. La tabla cita la función y la categoría (por ejemplo, GOVERN 6, riesgos de terceros).
+- **NIST CSF 2.0** (febrero de 2024) organiza los resultados de ciberseguridad en seis funciones: Gobernar (GV), Identificar (ID), Proteger (PR), Detectar (DE), Responder (RS) y Recuperar (RC). La tabla cita la categoría (por ejemplo, PR.AA, gestión de identidades, autenticación y control de acceso).
+- **COPPA** (15 U.S.C. §§ 6501–6506; regla de la FTC en 16 CFR Part 312) aplica a los *operadores* de servicios en línea dirigidos a menores de 13 años, o que recogen a sabiendas sus datos personales. No aplica a la escuela como tal, pero rige a los proveedores cuyas extensiones y servicios en la nube usa el laboratorio. La regla enmendada por la FTC, publicada el 22 de abril de 2025 (fecha de cumplimiento: 22 de abril de 2026), añade los identificadores biométricos a la definición de información personal; las fotos, videos y audios con la imagen o la voz de un menor ya estaban cubiertos. En el contexto escolar, la guía de la FTC permite que la escuela autorice la recolección en nombre de los padres solo para el fin educativo y nunca para un uso comercial.
+- **FERPA** (20 U.S.C. § 1232g; 34 CFR Part 99) aplica a las agencias e instituciones educativas que reciben fondos del Departamento de Educación de EE. UU. Protege los *registros educativos* (*education records*), es decir, los registros directamente relacionados con un estudiante que mantiene la institución o alguien que actúa en su nombre. Su divulgación requiere consentimiento escrito de los padres salvo que aplique una excepción, como la de *funcionario escolar* (*school official*) para proveedores bajo el control directo de la institución.
+- Un guion (—) indica que el marco no tiene un equivalente directo para ese control.
+
+### D.2 Tabla de mapeo
+
+| Control de PIVA-RE 1.0 | NIST AI RMF 1.0 | NIST CSF 2.0 | COPPA (16 CFR Part 312) | FERPA (34 CFR Part 99) |
+|---|---|---|---|---|
+| §3 Gobernanza, RACI y competencia | GOVERN 1 (políticas), GOVERN 2 (rendición de cuentas, roles y capacitación) | GV.RR (roles y responsabilidades), GV.PO (política), PR.AT (concienciación y capacitación) | — (obligación del operador; apoya la supervisión de proveedores por la escuela) | Acceso del personal limitado a *funcionarios escolares* con interés educativo legítimo (§ 99.31(a)(1)) |
+| 4.1.1 Clasificación de extensiones Nivel 1 / Nivel 2 | MAP 4 (componentes de terceros), GOVERN 6 (políticas sobre terceros) | ID.AM (gestión de activos), GV.SC (gestión de riesgos de la cadena de suministro) | El procesamiento local de Nivel 1 mantiene las imágenes de los menores fuera del operador; los servicios de Nivel 2 son operadores COPPA cuando recogen información personal | Los proveedores de Nivel 2 que reciban datos de estudiantes DEBEN encajar en una excepción, como la de funcionario escolar |
+| 4.1.2 Gobernanza de proveedores, roles Responsable y Encargado, retención cero | GOVERN 6, MANAGE 3 (riesgos de terceros gestionados) | GV.SC, GV.OC (contexto organizacional, requisitos legales) | Aviso del operador, retención limitada a lo razonablemente necesario y política escrita de retención (§ 312.10); autorización escolar limitada al fin educativo | Excepción de funcionario escolar: proveedor bajo control directo que usa los datos solo para el fin autorizado (§ 99.31(a)(1)(i)(B), § 99.33(a)) |
+| 4.1.3 Evaluación de Impacto de IA (AIIA) | MAP 1 (contexto), MAP 3 (beneficios y costos), MAP 5 (impactos en personas y grupos) | ID.RA (evaluación de riesgos), GV.OC | Documenta qué datos cubiertos por COPPA recogería cada servicio | Documenta si se crea o divulga algún registro educativo |
+| 4.1.4 Consentimiento parental verificable y alternativa equivalente | GOVERN 5 (relación con las partes afectadas), MAP 5 | GV.OC | Consentimiento parental verificable antes de recoger información personal (§ 312.5), o autorización escolar solo para el fin educativo | Consentimiento previo por escrito para divulgaciones no cubiertas por una excepción (§ 99.30) |
+| 4.2.1 Segmentación de red y filtrado DNS | MANAGE 2 (tratamiento del riesgo) | PR.IR (resiliencia de la infraestructura tecnológica), PR.PS (seguridad de plataformas), DE.CM (monitoreo continuo) | Apoya la seguridad razonable de los datos de menores (§ 312.8) | Apoya los *métodos razonables* para proteger los registros educativos (§ 99.31(a)(1)(ii)) |
+| 4.2.2 Cuentas genéricas de estación y bitácora local estación–estudiante | MANAGE 2 | PR.AA (gestión de identidades, autenticación y control de acceso), DE.AE (análisis de eventos adversos) | Las cuentas genéricas evitan enviar al operador el correo u otro dato de contacto en línea del menor | La segregación de cuentas de aula mantiene la identidad de los estudiantes fuera de los sistemas del proveedor; la bitácora local es un registro educativo y su acceso DEBE restringirse |
+| 4.2.3 Cubiertas físicas de cámara | MANAGE 2 | PR.PS, PR.DS (seguridad de los datos) | Limita la recolección de fotos y videos de menores | Limita la creación de grabaciones que podrían convertirse en registros educativos |
+| 4.2.4 Seguridad inalámbrica e inventario de kits | — | ID.AM, PR.PS | — | — |
+| 4.2.5 Integridad de software y lista blanca | GOVERN 6 | PR.PS, GV.SC | — | — |
+| 4.3.1 No-biometría por defecto (minimización de datos) | MEASURE 2 (privacidad, seguridad y equidad evaluadas), MANAGE 2 | PR.DS | Evita recoger imágenes, voz e identificadores biométricos; es más estricto que COPPA, que permite recogerlos con consentimiento parental verificable | Evita crear registros educativos con imágenes de estudiantes |
+| 4.3.2 Prácticas excepcionales con gestos o rostros (protección de plantillas biométricas) | MEASURE 2, MANAGE 2 | PR.DS | Los identificadores biométricos son información personal según la regla enmendada; el procesamiento se mantiene efímero y local | Si se conserva una grabación directamente relacionada con un estudiante, es un registro educativo |
+| 4.3.3 Validación contra sesgos y envenenamiento | MEASURE 2 (equidad, seguridad y resiliencia) | ID.RA | — | — |
+| 4.3.4 Límites físicos *Fail-Safe* | MEASURE 2 (seguridad física), MANAGE 1 (riesgos prioritarios tratados) | PR.PS | — | — |
+| 4.3.5 Supervisión humana *Human-in-the-Loop* | MAP 3 (supervisión humana), MANAGE 2 | GV.RR | — | — |
+| 4.4 Cierre de aula y sanitización | MANAGE 2 | PR.DS | Eliminación de la información personal del menor cuando ya no se necesita (§ 312.10) | Reduce los datos de estudiantes que mantienen la institución y sus proveedores |
+| §5 Matriz de riesgos R-01 a R-06 | MAP 5, MEASURE 1 (métodos), MANAGE 1 | ID.RA, GV.RM (estrategia de gestión de riesgos) | — | — |
+| §6 Respuesta a incidentes (cinco fases) | MANAGE 4 (respuesta, recuperación y comunicación) | DE.AE, RS.MA, RS.AN, RS.CO, RS.MI, RC.RP, RC.CO | Programa escrito de seguridad para la información personal de menores (§ 312.8) | Registro de divulgaciones (§ 99.32); la notificación de brechas sigue la ley estatal y la política de la institución |
+| §7 KPIs y auditoría interna | MEASURE 3 (seguimiento de riesgos), MEASURE 4 (retroalimentación), GOVERN 1 | GV.OV (supervisión), ID.IM (mejora) | — | — |
+| §8 Adopción formal y aprobación | GOVERN 1, GOVERN 2 | GV.PO, GV.RR | — | La notificación anual de los derechos FERPA sigue siendo deber propio de la institución (§ 99.7) |
+
+### D.3 Notas de alcance
+
+1. **COPPA y el umbral de 13 años.** COPPA protege a menores de 13 años. PIVA-RE aplica sus controles de privacidad a todo estudiante K-12, por lo que para estudiantes de 13 a 17 años va más allá de COPPA.
+2. **COPPA no prohíbe imágenes ni biometría.** Exige aviso, consentimiento parental verificable (o autorización escolar para el fin educativo) y límites de retención y uso. La regla de no-biometría por defecto de PIVA-RE (4.3.1) es una decisión de diseño más estricta que COPPA.
+3. **FERPA aplica a la institución.** FERPA obliga a las instituciones que reciben fondos del Departamento de Educación de EE. UU. Una escuela privada sin esos fondos puede quedar fuera de FERPA y seguir sujeta a la ley estatal.
+4. **Leyes estatales.** Muchos estados tienen leyes de privacidad estudiantil y de privacidad biométrica (por ejemplo, la *Biometric Information Privacy Act* de Illinois) que pueden ser más estrictas que la ley federal. Quedan fuera del alcance de este mapeo.
+5. **No es una determinación de cumplimiento.** Aplicar un control de PIVA-RE no hace por sí solo que una institución o un proveedor cumpla COPPA o FERPA. Usa esta tabla para ubicar evidencias y brechas, no como conclusión legal.
+
+### D.4 Referencias informativas (Estados Unidos)
+
+| Referencia | Emisor | Tema |
+|---|---|---|
+| NIST AI 100-1, Artificial Intelligence Risk Management Framework (AI RMF 1.0), 2023 | National Institute of Standards and Technology | Gestión de riesgos de IA |
+| NIST CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0, 2024 | National Institute of Standards and Technology | Gestión de riesgos de ciberseguridad |
+| Children's Online Privacy Protection Act, 15 U.S.C. §§ 6501–6506; Children's Online Privacy Protection Rule, 16 CFR Part 312 (regla enmendada publicada el 22 de abril de 2025) | Federal Trade Commission | Privacidad en línea de menores de 13 años |
+| Family Educational Rights and Privacy Act, 20 U.S.C. § 1232g; 34 CFR Part 99 | U.S. Department of Education | Privacidad de los registros educativos de los estudiantes |
+
 ---
 
 <!-- nav -->
-[Índice](../README.md) | [Siguiente: Alcance y marco normativo →](01-alcance-y-marco-normativo.md)
+[Índice](../../README.es.md) | [Siguiente: Alcance y marco normativo →](01-alcance-y-marco-normativo.md)

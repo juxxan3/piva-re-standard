@@ -1,6 +1,6 @@
 # 03 · Seguridad técnica del laboratorio
 
-> **PIVA-RE 1.0.0 · Edición Abierta · Diciembre 2026** · Licencia [CC BY-SA 4.0](../LICENSE)
+> **PIVA-RE 1.0 · v1.1.0 · Edición Bilingüe (EN / ES) · Diciembre 2026** · Licencia [CC BY-SA 4.0](../../LICENSE) · 🌐 [English](../en/03-lab-technical-security.md) | Español
 
 Endurecimiento de red, cuentas, cámaras, kits y software, y seguridad física de los robots controlados por IA.
 
@@ -65,4 +65,4 @@ Este anexo muestra cómo se aplican los controles a plataformas frecuentes en la
 ---
 
 <!-- nav -->
-[← Anterior: Privacidad de menores e IA](02-privacidad-menores-e-ia.md) | [Índice](../README.md) | [Siguiente: Operación, cierre e incidentes →](04-operacion-cierre-e-incidentes.md)
+[← Anterior: Privacidad de menores e IA](02-privacidad-menores-e-ia.md) | [Índice](../../README.es.md) | [Siguiente: Operación, cierre e incidentes →](04-operacion-cierre-e-incidentes.md)

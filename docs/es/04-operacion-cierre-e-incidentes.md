@@ -1,6 +1,6 @@
 # 04 · Operación, cierre e incidentes
 
-> **PIVA-RE 1.0.0 · Edición Abierta · Diciembre 2026** · Licencia [CC BY-SA 4.0](../LICENSE)
+> **PIVA-RE 1.0 · v1.1.0 · Edición Bilingüe (EN / ES) · Diciembre 2026** · Licencia [CC BY-SA 4.0](../../LICENSE) · 🌐 [English](../en/04-operations-teardown-and-incidents.md) | Español
 
 Lo que hace el instructor al terminar cada sesión y cómo responde la institución ante un incidente.
 
@@ -8,7 +8,7 @@ Este documento es una vista temática del [protocolo completo](00-protocolo-comp
 
 ## 4.4 Fase 4: Cierre de sesión y sanitización post-clase (ISO/IEC 27002, control 8.10)
 
-Dado que los archivos de proyecto (por ejemplo, `.mblock`) y la caché del navegador pueden retener muestras de imágenes utilizadas durante el entrenamiento, al finalizar cada sesión el instructor ejecuta obligatoriamente el siguiente procedimiento de sanitización (ver [`checklist-cierre-aula.md`](../templates/checklist-cierre-aula.md)):
+Dado que los archivos de proyecto (por ejemplo, `.mblock`) y la caché del navegador pueden retener muestras de imágenes utilizadas durante el entrenamiento, al finalizar cada sesión el instructor ejecuta obligatoriamente el siguiente procedimiento de sanitización (ver [`checklist-cierre-aula.md`](../../templates/es/checklist-cierre-aula.md)):
 
 #### 4.4.1 Cierre físico de cámaras
 
@@ -56,4 +56,4 @@ Actualizar la ficha AIIA, ajustar los permisos de red o el guion pedagógico y v
 ---
 
 <!-- nav -->
-[← Anterior: Seguridad técnica del laboratorio](03-seguridad-tecnica-laboratorio.md) | [Índice](../README.md) | [Siguiente: Gobernanza, AIIA y KPIs →](05-gobernanza-aiia-y-kpis.md)
+[← Anterior: Seguridad técnica del laboratorio](03-seguridad-tecnica-laboratorio.md) | [Índice](../../README.es.md) | [Siguiente: Gobernanza, AIIA y KPIs →](05-gobernanza-aiia-y-kpis.md)
